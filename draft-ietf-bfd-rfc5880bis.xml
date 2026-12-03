@@ -1359,7 +1359,8 @@ DOWN|    | INIT |--------------------->|  UP  |    |INIT, UP
             <dd>
 	The diagnostic code specifying the reason for the most recent
       change in the local session state.  This MUST be initialized to
-      zero (No Diagnostic).
+      zero (No Diagnostic). It MUST also be re-initialized to zero
+      (No Diagnostic) when the local session state transitions to Up.
 	</dd>
             <dt>bfd.DesiredMinTxInterval</dt>
             <dd>
@@ -2863,7 +2864,13 @@ DOWN|    | INIT |--------------------->|  UP  |    |INIT, UP
       This version includes the following changes from version -02:
       </t>
       <ul>
-      <li></li>
+      <li>Addressed the HFDU Errata:</li>
+      <li>
+         <ul>
+            <li>5205 (https://errata.rfc-editor.org/eid5205/) -- no changes</li>
+            <li>7240 (https://errata.rfc-editor.org/eid7240/)</li>
+         </ul>
+      </li>
       </ul>
 </section>
 
